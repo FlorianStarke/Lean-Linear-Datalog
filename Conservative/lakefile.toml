@@ -1,0 +1,5 @@
+name = "conservative-csp"
+version = "0.1.0"
+defaultTargets = ["ConservativeCSP"]
+[[lean_lib]]
+name = "ConservativeCSP"

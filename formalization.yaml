@@ -1,0 +1,168 @@
+# Lean formalisation accompanying the paper by Manuel Bodirsky and Florian Starke.
+version: "v0.6"
+project:
+  name: "Finite-domain constraint satisfaction in linear Datalog"
+  description: >-
+    A Lean formalisation of the four-way classification, the direct
+    conservative proof, the symmetric Datalog corollary, and the finite
+    reduction tree for ordered solution selection. Earlier results from
+    the literature occur as explicit mathematical hypotheses.
+  authors: ["Manuel Bodirsky", "Florian Starke"]
+  responsible_maintainers: ["Manuel Bodirsky", "Florian Starke"]
+  license: "Apache-2.0"
+classification:
+  arxiv: ["cs.LO", "cs.CC"]
+  msc2020: ["68Q17", "08B05", "03B35"]
+sources:
+  - title: "Finite-domain constraint satisfaction in linear Datalog"
+    authors: ["Manuel Bodirsky", "Florian Starke"]
+    type: paper
+    relationship: formalizes
+    id: "sha256:cece61592e5c9760b435c245966f2e923a0924f6307f79bf8da41a63233e5a06"
+    location: "linear-datalog-6.tex"
+    note: "TeX source of the arXiv version, 202271 bytes, 3661 lines. See README.md for exact alignment."
+  - title: "Dualities for constraint satisfaction problems"
+    authors: ["A. Bulatov", "A. Krokhin", "B. Larose"]
+    type: paper
+    location: "Complexity of Constraints, LNCS 5250 (2008), Section 4"
+    relationship: background
+    note: "NecessityInput on cores."
+  - title: "n-permutability and linear Datalog implies symmetric Datalog"
+    authors: ["A. Kazda"]
+    type: paper
+    id: "https://doi.org/10.23638/LMCS-14(2:3)2018"
+    relationship: background
+    note: "Symmetric Datalog criterion with the necessity result of Larose and Tesson."
+  - title: "Digraphs modulo primitive positive constructability"
+    authors: ["Florian Starke"]
+    type: other
+    location: "PhD thesis, TU Dresden, 2024"
+    relationship: background
+    note: "HM and st-Con, and the bounded-width criterion, as in cor:symmetric."
+  - title: "The complexity of satisfiability problems: refining Schaefer's theorem"
+    type: paper
+    id: "https://doi.org/10.1016/j.jcss.2008.11.001"
+    relationship: background
+    note: "Post input of the conservative module."
+  - title: "Near unanimity constraints have bounded pathwidth duality"
+    authors: ["Libor Barto", "Marcin Kozik", "Ross Willard"]
+    type: paper
+    id: "https://doi.org/10.1109/LICS.2012.24"
+    location: "LICS 2012, Theorem 7"
+    relationship: background
+    note: "OneSortedNU hypothesis."
+  - title: "The Shape of Congruence Lattices"
+    authors: ["Keith A. Kearnes", "Emil W. Kiss"]
+    type: book
+    location: "Memoirs of the AMS, vol. 222, no. 1046, 2013, Theorem 8.14"
+    relationship: background
+    note: "Join semidistributivity for the CubeNUInput hypothesis."
+  - title: "Varieties with few subalgebras of powers"
+    authors: ["J. Berman", "P. Idziak", "P. Marković", "R. McKenzie", "M. Valeriote", "R. Willard"]
+    type: paper
+    location: "Transactions of the AMS 362 (2010), 1445–1473, Theorems 2.12, 4.2 and 4.4"
+    relationship: background
+    note: "Cube, edge, modularity and near-unanimity results for CubeNUInput."
+  - title: "Finitely related clones and algebras with cube terms"
+    authors: ["P. Marković", "M. Maróti", "R. McKenzie"]
+    type: paper
+    location: "Order 29 (2012), 345–359, Theorem 2.1"
+    relationship: background
+    note: "CubeBlockerInput hypothesis."
+  - title: "The smallest hard trees"
+    authors: ["Manuel Bodirsky", "Jakub Bulín", "Florian Starke", "M. Wernthaler"]
+    type: paper
+    id: "https://doi.org/10.1007/s10601-023-09341-8"
+    location: "Constraints 28 (2023), 105–137, Theorem 22"
+    relationship: background
+    note: "ObstructionInput uses the implication to a chain with a common unary diagonal."
+  - title: "Linear Datalog and bounded path duality of relational structures"
+    authors: ["Víctor Dalmau"]
+    type: paper
+    id: "https://doi.org/10.2168/LMCS-1(1:5)2005"
+    location: "Logical Methods in Computer Science 1(1), 2005, Theorem 5"
+    relationship: background
+    note: "DalmauEquivalence and its forward direction DalmauInput."
+  - title: "Notes on CSPs and Polymorphisms"
+    authors: ["Zarathustra Brady"]
+    type: other
+    location: "https://www.notzeb.com/csp-notes.pdf"
+    relationship: adapts
+    note: "Section 3.2, partial semilattice construction."
+  - title: "Nondeterministic space is closed under complementation"
+    authors: ["Neil Immerman"]
+    type: paper
+    location: "SIAM Journal on Computing 17 (1988), 935–938"
+    relationship: adapts
+    note: "The inductive counting argument is proved directly for the search graph."
+  - title: "The method of forced enumeration for nondeterministic automata"
+    authors: ["Róbert Szelepcsényi"]
+    type: paper
+    location: "Acta Informatica 26 (1988), 279–284"
+    relationship: background
+status:
+  scope: >-
+    The two projects check the mathematical arguments relative to the
+    explicit literature inputs. The general proof includes mixed empty
+    and nonempty sorts. Search covers decision configurations and the
+    correctness of a fixed tree of selection reductions. Turing machines,
+    bit-space bounds, hardness and the final complexity interpretations
+    are external. The sorry count refers to the solutions only.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+    - method: agent
+      models: ["GPT-6"]
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.24.0-rc1, Lake, standard library, local kernel replay, source adaptation"
+      prompting_notes: "Update the existing Lean proofs to linear-datalog-6.tex."
+  spend_usd: "not tracked"
+  notes: >-
+    An automated agent constructed and checked the development. It is
+    published by the authors listed above.
+fidelity:
+  divergences: >-
+    See README.md for bag capacity, cumulative counts, stabilising
+    exponents and the scope of the search and example proofs. Only the
+    independent challenge has placeholders, one for each of 13 targets.
+review:
+  status: "self-assessed"
+  reviewers: []
+  notes: >-
+    Clean builds and three local Lean kernel replays, one using the
+    standalone challenge interface. The GitHub Actions workflow repeats
+    all builds and replays on every push. No independent kernel or
+    registry check.
+alignment:
+  namespace: "KK"
+  statements:
+    - source: "th:main"
+      lean: "KK.classification"
+    - source: "main:kk implies main:pw"
+      lean: "KK.core_pathwidth"
+    - source: "lem:kk-boolean"
+      lean: "KK.excludes_of_chain"
+    - source: "th:typed"
+      lean: "KK.typed"
+    - source: "prop:transfer"
+      lean: "KK.width_bound"
+    - source: "cor:symmetric"
+      lean: "KK.symmetric"
+    - source: "lem:nu-search"
+      lean: "KK.absorbing_tags"
+    - source: "th:search finite tree"
+      lean: "KK.selection_plan"
+    - source: "th:search correctness"
+      lean: "KK.Select.selection"
+    - source: "Deterministic search, decision sites"
+      lean: "KK.symmetric_plan"
+    - source: "Deterministic search, solution graph"
+      lean: "KK.Select.symmetric_selection"
+    - source: "th:conservative"
+      lean: "ConservativeCSP.Ordinary.six_conditions"
+    - source: "th:typedpair"
+      lean: "ConservativeCSP.typed_pair_theorem"
+    - source: "lem:bool"
+      lean: "ConservativeCSP.Ordinary.failed_pair"

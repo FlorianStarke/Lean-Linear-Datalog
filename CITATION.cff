@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this formalisation, please cite the paper below."
+title: "Lean formalisation of Finite-domain constraint satisfaction in linear Datalog"
+type: software
+authors:
+  - family-names: Bodirsky
+    given-names: Manuel
+    affiliation: "Institut für Algebra, TU Dresden"
+  - family-names: Starke
+    given-names: Florian
+    affiliation: "Institut für Algebra, TU Dresden"
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "Finite-domain constraint satisfaction in linear Datalog"
+  authors:
+    - family-names: Bodirsky
+      given-names: Manuel
+    - family-names: Starke
+      given-names: Florian

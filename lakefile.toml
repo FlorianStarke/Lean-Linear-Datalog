@@ -1,0 +1,11 @@
+name = "KKPathwidth"
+version = "1.0.0"
+defaultTargets = ["Solution"]
+[leanOptions]
+experimental.module = true
+[[lean_lib]]
+name = "KK"
+[[lean_lib]]
+name = "Solution"
+[[lean_lib]]
+name = "Challenge"

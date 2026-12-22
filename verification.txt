@@ -1,0 +1,235 @@
+Lean (version 4.24.0-rc1, arm64-apple-darwin23.6.0, commit 919e297292280cdb27598edd4e03437be5850221, Release)
+✔ [2/45] Built KK.Statement (420ms)
+✔ [3/45] Built KK.Algebra (199ms)
+✔ [4/45] Built KK.Search (214ms)
+✔ [5/45] Built KK.Relations (308ms)
+✔ [6/45] Built KK.Language (346ms)
+✔ [7/45] Built KK.Counting (204ms)
+✔ [8/45] Built KK.CoreSpec (156ms)
+✔ [9/45] Built KK.Tapes (272ms)
+✔ [10/45] Built KK.Rooted (237ms)
+✔ [11/45] Built KK.SymSpec (221ms)
+✔ [12/45] Built KK.Finite (220ms)
+✔ [13/45] Built KK.Powers (256ms)
+✔ [14/45] Built KK.Paths (259ms)
+✔ [15/45] Built KK.Obstructions (330ms)
+✔ [16/45] Built KK.Selection (373ms)
+✔ [17/45] Built KK.Guard (373ms)
+✔ [18/45] Built KK.Product (282ms)
+✔ [19/45] Built KK.SearchProof (244ms)
+✔ [20/45] Built KK.Monoid (309ms)
+✔ [21/45] Built KK.Smaller (384ms)
+✔ [22/45] Built KK.Encoding (381ms)
+✔ [23/45] Built KK.Clock (240ms)
+✔ [24/45] Built KK.Point (251ms)
+✔ [25/45] Built KK.Retraction (330ms)
+✔ [26/45] Built KK.Complement (259ms)
+✔ [27/45] Built KK.Lift (376ms)
+✔ [28/45] Built KK.Rank (367ms)
+✔ [29/45] Built KK.Tag (263ms)
+✔ [30/45] Built KK.Induction (239ms)
+✔ [31/45] Built KK.TagLists (248ms)
+✔ [32/45] Built KK.Consequence (208ms)
+✔ [33/45] Built KK.Ordered (295ms)
+✔ [34/45] Built KK.Padding (297ms)
+✔ [35/45] Built KK.Core (253ms)
+✔ [36/45] Built KK.Empty (293ms)
+✔ [37/45] Built KK.PinQueries (262ms)
+✔ [38/45] Built KK.Symmetric (219ms)
+✔ [39/45] Built KK.Exclusions (357ms)
+✔ [40/45] Built KK.Plan (237ms)
+✔ [41/45] Built KK.Readout (197ms)
+✔ [42/45] Built KK.HM (419ms)
+✔ [43/45] Built KK.SymSearch (212ms)
+✔ [44/45] Built Solution (186ms)
+Build completed successfully (45 jobs).
+⚠ [2/3] Built Challenge (922ms)
+warning: Challenge.lean:748:8: declaration uses 'sorry'
+warning: Challenge.lean:754:8: declaration uses 'sorry'
+warning: Challenge.lean:760:8: declaration uses 'sorry'
+warning: Challenge.lean:767:8: declaration uses 'sorry'
+warning: Challenge.lean:774:8: declaration uses 'sorry'
+warning: Challenge.lean:780:8: declaration uses 'sorry'
+warning: Challenge.lean:786:8: declaration uses 'sorry'
+warning: Challenge.lean:791:8: declaration uses 'sorry'
+warning: Challenge.lean:798:8: declaration uses 'sorry'
+warning: Challenge.lean:806:8: declaration uses 'sorry'
+warning: Challenge.lean:815:8: declaration uses 'sorry'
+warning: Challenge.lean:823:8: declaration uses 'sorry'
+warning: Challenge.lean:829:8: declaration uses 'sorry'
+Build completed successfully (3 jobs).
+Replaying solution with 1706 declarations
+  KK.kearnesKiss uses #[Classical.choice, propext, Quot.sound]
+  KK.pathwidthSearch uses #[propext, Classical.choice, Quot.sound]
+  KK.finiteCSP uses #[Classical.choice, propext, Quot.sound]
+  KK.linearDatalog uses #[Classical.choice, propext, Quot.sound]
+  KK.typed uses #[Classical.choice, propext, Quot.sound]
+  KK.excludes_of_chain uses #[propext, Quot.sound]
+  KK.core_pathwidth uses #[Classical.choice, propext, Quot.sound]
+  KK.classification uses #[Classical.choice, propext, Quot.sound]
+  KK.symmetric uses #[Classical.choice, propext, Quot.sound]
+  KK.width_bound uses #[Classical.choice, propext, Quot.sound]
+  KK.absorbing_tags uses #[propext, Classical.choice, Quot.sound]
+  KK.selection_plan uses #[Classical.choice, propext, Quot.sound]
+  KK.symmetric_plan uses #[Classical.choice, propext, Quot.sound]
+  KK.Ordinary.exists_core uses #[Classical.choice, propext, Quot.sound]
+  KK.Ordinary.on_every_core uses #[propext]
+  KK.Ordinary.lin_no_chain uses #[propext, Quot.sound]
+  KK.Ordinary.through_power uses #[Quot.sound, propext]
+  KK.Ordinary.order_of_horn uses #[propext, Quot.sound]
+  KK.Template.transfer_width uses #[Classical.choice, propext, Quot.sound]
+  KK.majority_through uses #[propext]
+  KK.nu_meet uses #[Classical.choice, propext, Quot.sound]
+  KK.Select.simultaneous_tags uses #[Classical.choice, Quot.sound, propext]
+  KK.Select.allowed_stable uses #[Classical.choice, Quot.sound]
+  KK.Select.allowed_iff uses #[propext]
+  KK.Select.possible_iff uses #[propext]
+  KK.Select.read_composite uses #[propext, Classical.choice, Quot.sound]
+  KK.Select.lift_length uses #[Classical.choice, propext, Quot.sound]
+  KK.Select.scan_length uses #[Classical.choice, propext, Quot.sound]
+  KK.Select.restriction_length uses #[propext]
+  KK.Select.selection uses #[Classical.choice, propext, Quot.sound]
+  KK.Select.padded_selection uses #[Classical.choice, propext, Quot.sound]
+  KK.Select.ordinary_selection uses #[Classical.choice, propext, Quot.sound]
+  KK.Select.flat_hom uses #[propext, Quot.sound]
+  KK.Select.all_sites uses #[Classical.choice, propext, Quot.sound]
+  KK.Select.symmetric_selection uses #[Classical.choice, propext, Quot.sound]
+Replaying with the independent challenge definitions and exact challenge types
+  KK.kearnesKiss uses #[Classical.choice, propext, Quot.sound]
+  KK.pathwidthSearch uses #[propext, Classical.choice, Quot.sound]
+  KK.finiteCSP uses #[Classical.choice, propext, Quot.sound]
+  KK.linearDatalog uses #[Classical.choice, propext, Quot.sound]
+  KK.typed uses #[Classical.choice, propext, Quot.sound]
+  KK.excludes_of_chain uses #[propext, Quot.sound]
+  KK.core_pathwidth uses #[Classical.choice, propext, Quot.sound]
+  KK.classification uses #[Classical.choice, propext, Quot.sound]
+  KK.symmetric uses #[Classical.choice, propext, Quot.sound]
+  KK.width_bound uses #[Classical.choice, propext, Quot.sound]
+  KK.absorbing_tags uses #[propext, Classical.choice, Quot.sound]
+  KK.selection_plan uses #[Classical.choice, propext, Quot.sound]
+  KK.symmetric_plan uses #[Classical.choice, propext, Quot.sound]
+  KK.Ordinary.exists_core uses #[Classical.choice, propext, Quot.sound]
+  KK.Ordinary.on_every_core uses #[propext]
+  KK.Ordinary.lin_no_chain uses #[propext, Quot.sound]
+  KK.Ordinary.through_power uses #[Quot.sound, propext]
+  KK.Ordinary.order_of_horn uses #[propext, Quot.sound]
+  KK.Template.transfer_width uses #[Classical.choice, propext, Quot.sound]
+  KK.majority_through uses #[propext]
+  KK.nu_meet uses #[Classical.choice, propext, Quot.sound]
+  KK.Select.simultaneous_tags uses #[Classical.choice, Quot.sound, propext]
+  KK.Select.allowed_stable uses #[Classical.choice, Quot.sound]
+  KK.Select.allowed_iff uses #[propext]
+  KK.Select.possible_iff uses #[propext]
+  KK.Select.read_composite uses #[propext, Classical.choice, Quot.sound]
+  KK.Select.lift_length uses #[Classical.choice, propext, Quot.sound]
+  KK.Select.scan_length uses #[Classical.choice, propext, Quot.sound]
+  KK.Select.restriction_length uses #[propext]
+  KK.Select.selection uses #[Classical.choice, propext, Quot.sound]
+  KK.Select.padded_selection uses #[Classical.choice, propext, Quot.sound]
+  KK.Select.ordinary_selection uses #[Classical.choice, propext, Quot.sound]
+  KK.Select.flat_hom uses #[propext, Quot.sound]
+  KK.Select.all_sites uses #[Classical.choice, propext, Quot.sound]
+  KK.Select.symmetric_selection uses #[Classical.choice, propext, Quot.sound]
+Both local kernel replays passed.
+✔ [2/28] Built ConservativeCSP.Relations (1.2s)
+✔ [3/28] Built ConservativeCSP.WalkProgram (1.5s)
+✔ [4/28] Built ConservativeCSP.Tapes (472ms)
+✔ [5/28] Built ConservativeCSP.Arrows (448ms)
+✔ [6/28] Built ConservativeCSP.Rooted (360ms)
+✔ [7/28] Built ConservativeCSP.Finite (354ms)
+✔ [8/28] Built ConservativeCSP.Phases (2.4s)
+✔ [9/28] Built ConservativeCSP.Transfer (455ms)
+✔ [10/28] Built ConservativeCSP.NearUnanimity (367ms)
+✔ [11/28] Built ConservativeCSP.Pointed (534ms)
+✔ [12/28] Built ConservativeCSP.Choice (349ms)
+✔ [13/28] Built ConservativeCSP.Inheritance (362ms)
+✔ [14/28] Built ConservativeCSP.Ranking (422ms)
+✔ [15/28] Built ConservativeCSP.Main (363ms)
+✔ [16/28] Built ConservativeCSP.Paths (380ms)
+✔ [17/28] Built ConservativeCSP.Obstructions (384ms)
+✔ [18/28] Built ConservativeCSP.Encoding (389ms)
+✔ [19/28] Built ConservativeCSP.EmptySorts (379ms)
+✔ [20/28] Built ConservativeCSP.Language (482ms)
+✔ [21/28] Built ConservativeCSP.SmallUnary (290ms)
+✔ [22/28] Built ConservativeCSP.PairCondition (362ms)
+✔ [23/28] Built ConservativeCSP.Boolean (2.0s)
+✔ [24/28] Built ConservativeCSP.Preservation (323ms)
+✔ [25/28] Built ConservativeCSP.Chains (363ms)
+✔ [26/28] Built ConservativeCSP.Classification (295ms)
+✔ [27/28] Built ConservativeCSP (262ms)
+Build completed successfully (28 jobs).
+structure ConservativeCSP.Ordinary.Literature : Prop
+number of parameters: 0
+fields:
+  ConservativeCSP.Ordinary.Literature.bkw : OneSortedNU
+  ConservativeCSP.Ordinary.Literature.post : Post
+  ConservativeCSP.Ordinary.Literature.dalmau : ∀ {L : Lang} (B : Structure L),
+      Finite B → (PathwidthDuality B.model ↔ LinearDatalog B)
+  ConservativeCSP.Ordinary.Literature.bkl : ∀ {L : Lang} (B : Structure L),
+      Finite B → IsCore B → PathwidthDuality B.model → KK B
+constructor:
+  ConservativeCSP.Ordinary.Literature.mk (bkw : OneSortedNU) (post : Post)
+    (dalmau : ∀ {L : Lang} (B : Structure L), Finite B → (PathwidthDuality B.model ↔ LinearDatalog B))
+    (bkl : ∀ {L : Lang} (B : Structure L), Finite B → IsCore B → PathwidthDuality B.model → KK B) : Literature
+structure ConservativeCSP.Ordinary.Classification {L : Lang} (B : Structure L) : Prop
+number of parameters: 2
+fields:
+  ConservativeCSP.Ordinary.Classification.pathwidth : PairProperty B.model ↔ PathwidthDuality B.model
+  ConservativeCSP.Ordinary.Classification.datalog : PairProperty B.model ↔ LinearDatalog B
+  ConservativeCSP.Ordinary.Classification.kearnesKiss : PairProperty B.model ↔ KK B
+  ConservativeCSP.Ordinary.Classification.pp : PairProperty B.model ↔ NoConstruction B
+  ConservativeCSP.Ordinary.Classification.localPP : PairProperty B.model ↔ NoLocal B
+constructor:
+  ConservativeCSP.Ordinary.Classification.mk {L : Lang} {B : Structure L}
+    (pathwidth : PairProperty B.model ↔ PathwidthDuality B.model) (datalog : PairProperty B.model ↔ LinearDatalog B)
+    (kearnesKiss : PairProperty B.model ↔ KK B) (pp : PairProperty B.model ↔ NoConstruction B)
+    (localPP : PairProperty B.model ↔ NoLocal B) : Classification B
+ConservativeCSP.Ordinary.six_conditions (references : Literature) {L : Lang} (B : Structure L) (finite : Finite B)
+  (conservative : Conservative B) : Classification B
+'ConservativeCSP.Ordinary.six_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+ConservativeCSP.Ordinary.six_conditions_small_unaries (references : Literature) {L : Lang} (B : Structure L)
+  (finite : Finite B) (small : SmallUnary B) : Classification B
+'ConservativeCSP.Ordinary.six_conditions_small_unaries' depends on axioms: [propext, Classical.choice, Quot.sound]
+ConservativeCSP.typed_pair_theorem {σ : Sig} (bkw : OneSortedNU) (B : Model σ) (ss : Enumerated σ.S)
+  (rs : Enumerated σ.R) (ds : ∀ (i : σ.S), Enumerated (B.D i)) (cons : NamesAllUnaries B) (pairs : PairProperty B) :
+  PathwidthDuality B
+'ConservativeCSP.typed_pair_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+ConservativeCSP.obstruction_transfer {σ : Sig} {B : Model σ} {q : Bin B} (qp : BP q) (qc : BC q) {i : σ.S} {c d : B.D i}
+  (arrow : Arrow q i c d) (finite : ∀ (i : σ.S), Enumerated (B.D i)) (live : ∀ (i : σ.S), Nonempty (B.D i)) {j t : Nat}
+  (lift : ObstructionDual (liftTarget q) (j + 1)) (lists : ObstructionDual (minus B i) (t + 1)) :
+  ObstructionDual B (t + j + 1 + 1)
+'ConservativeCSP.obstruction_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ConservativeCSP.dual_iff_obstruction {σ : Sig} {B : Model σ} (live : ∀ (i : σ.S), Nonempty (B.D i)) (k : Nat) :
+  Dual B k ↔ ObstructionDual B k
+'ConservativeCSP.dual_iff_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ConservativeCSP.Ordinary.finite_preservation : Geiger
+'ConservativeCSP.Ordinary.finite_preservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ConservativeCSP.Ordinary.kk_no_construction {L : Lang} {B : Structure L} (h : KK B) : NoConstruction B
+'ConservativeCSP.Ordinary.kk_no_construction' depends on axioms: [propext, Quot.sound]
+ConservativeCSP.FourVertex.program_correct {V : Type} (I : FourVertex.Input V) :
+  FourVertex.Derives I FourVertex.State.goal ↔ ¬∃ f, FourVertex.Solution I f
+'ConservativeCSP.FourVertex.program_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+ConservativeCSP.Ordinary.failed_pair {L : Lang} {B : Structure L} (post : Post) (geiger : Geiger) (fin : Finite B)
+  (pins : ∀ (a : B.D), Named B fun x => x = a) {a b : B.D} (ne : a ≠ b) (pair : Named B fun x => x = a ∨ x = b)
+  (bad : ¬PairWitness B a b) : OnPair B a b horn.rel ∨ OnPair B b a horn.rel ∨ OnPair B a b affine.rel
+'ConservativeCSP.Ordinary.failed_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConservativeCSP.Phases.pair_tables' depends on axioms: [propext]
+'ConservativeCSP.Phases.preservation' depends on axioms: [propext]
+'ConservativeCSP.Phases.profiles' depends on axioms: [propext]
+'ConservativeCSP.Phases.leaf_domains' depends on axioms: [propext]
+Replaying the conservative proof with 1211 declarations
+  ConservativeCSP.Ordinary.six_conditions uses #[Classical.choice, propext, Quot.sound]
+  ConservativeCSP.Ordinary.six_conditions_small_unaries uses #[Classical.choice, propext, Quot.sound]
+  ConservativeCSP.Ordinary.failed_pair uses #[propext, Quot.sound, Classical.choice]
+  ConservativeCSP.Ordinary.finite_preservation uses #[Classical.choice, propext, Quot.sound]
+  ConservativeCSP.Ordinary.kk_no_construction uses #[propext, Quot.sound]
+  ConservativeCSP.typed_pair_theorem uses #[Classical.choice, propext, Quot.sound]
+  ConservativeCSP.obstruction_transfer uses #[propext, Classical.choice, Quot.sound]
+  ConservativeCSP.dual_iff_obstruction uses #[Classical.choice, propext, Quot.sound]
+  ConservativeCSP.FourVertex.program_correct uses #[propext, Classical.choice, Quot.sound]
+  ConservativeCSP.Phases.conservative uses #[propext]
+  ConservativeCSP.Phases.pair_tables uses #[propext]
+  ConservativeCSP.Phases.preservation uses #[propext]
+  ConservativeCSP.Phases.profiles uses #[propext]
+  ConservativeCSP.Phases.leaf_domains uses #[propext]
+Conservative kernel replay passed.

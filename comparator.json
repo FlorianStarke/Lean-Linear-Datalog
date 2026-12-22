@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "KK.kearnesKiss",
+    "KK.pathwidthSearch",
+    "KK.finiteCSP",
+    "KK.linearDatalog",
+    "KK.typed",
+    "KK.excludes_of_chain",
+    "KK.core_pathwidth",
+    "KK.classification",
+    "KK.symmetric",
+    "KK.width_bound",
+    "KK.absorbing_tags",
+    "KK.selection_plan",
+    "KK.symmetric_plan"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
